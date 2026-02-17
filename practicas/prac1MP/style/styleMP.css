@@ -1,0 +1,45 @@
+
+
+.tablaTemperaturas {
+    margin: 20px auto;
+    border-collapse: collapse;
+    width: 80%;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.tablaTemperaturas th, .tablaTemperaturas td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+
+.frio {
+    color: blue;
+}
+
+.calor {
+    color: red;
+}
+
+.min {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.max {
+    font-style: italic;
+    color: brown;
+}
+
+.finde {
+    background-color: #54c52e; /* verde claro */
+}
+
+.fondo-am {
+    background-color: #ddcd25; /* amarillo claro */
+}
+
+.info {
+    margin-top: 20px;
+    font-size: 1.1em;
+}

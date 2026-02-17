@@ -1,0 +1,80 @@
+/* Selectores agrupados para afectar SOLO a estos 4 formularios */
+.form-register, 
+.form-login, 
+.form-figurine, 
+.form-delete-figurine {
+    max-width: 450px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    font-family: sans-serif;
+}
+
+/* Títulos dentro de esos formularios */
+.form-register h2, .form-login h2, .form-figurine h2, .form-delete-figurine h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 1.5rem;
+}
+
+/* Inputs y elementos de formulario específicos */
+.form-register input, .form-login input, .form-figurine input, .form-delete-figurine input,
+.form-figurine textarea, .form-delete-figurine select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 20px 0;
+    display: inline-block;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Importante para el ancho */
+}
+
+/* Botones */
+.form-register button, .form-login button, .form-figurine button, .form-delete-figurine button {
+    width: 100%;
+    background-color: #4CAF50;
+    color: white;
+    padding: 14px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.form-register button:hover, .form-login button:hover, .form-figurine button:hover {
+    background-color: #45a049;
+}
+
+/* Estilo especial para el botón de eliminar */
+.form-delete-figurine .btn-danger {
+    background-color: #f44336;
+}
+
+.form-delete-figurine .btn-danger:hover {
+    background-color: #da190b;
+}
+
+/* Errores y notas */
+.form-errors {
+    background-color: #fee;
+    color: #c00;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    border: 1px solid #fcc;
+}
+
+.form-note {
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+.form-delete-figurine .btn-secondary {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    color: #666;
+    margin-top: 10px;
+}

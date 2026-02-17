@@ -1,0 +1,29 @@
+/* Estilo para estado insuficiente */
+.insuficiente {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+/* Estilo para estado aprobado */
+.aprobado {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+/* Estilo para estado destacado */
+.destacado {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+/* Estilo general de la tabla */
+.notas-estudiantes {
+    border-collapse: collapse;
+    width: 50%;
+    margin-bottom: 20px;
+}
+
+.notas-estudiantes th, .notas-estudiantes td {
+    background-color: #343a40;
+    color: white;
+}

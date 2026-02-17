@@ -1,0 +1,60 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex; /* Centra el contenido */
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f0f0f0; /* Fondo general */
+}
+
+/* Contenedor para la tabla */
+.tabla-container {
+    padding: 20px;
+    background-color: #000; /* Fondo negro alrededor de la tabla */
+    border: 1px solid #000;
+}
+
+/* Estilos de la tabla */
+#tablaMultiplicar {
+    border-collapse: separate; /* Permite espaciado entre celdas */
+    border-spacing: 2px; /* Espacio entre celdas */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    background-color: #000; /* Fondo negro para el espaciado */
+}
+
+/* Estilos comunes para todas las celdas */
+#tablaMultiplicar td {
+    width: 35px; /* Ancho fijo para mantener la forma cuadrada */
+    height: 35px; /* Altura fija */
+    text-align: center;
+    font-weight: bold;
+    color: #fff; /* Color de texto blanco por defecto */
+    border: none; /* Quitamos bordes individuales */
+}
+
+/* Estilo para la celda "X" (0,0) */
+.celda-cruz {
+    background-color: #008000; /* Verde oscuro */
+    color: #fff;
+    font-size: 1.1em;
+}
+
+/* Estilo para la primera fila (Encabezados de columna 0-9) */
+.encabezado-columna {
+    background-color: #008000; /* Verde oscuro */
+    color: #fff;
+}
+
+/* Estilo para la primera columna (Encabezados de fila 0-9) */
+.encabezado-fila {
+    background-color: #008000; /* Verde oscuro */
+    color: #fff;
+}
+
+/* Estilo para el resto de celdas (Resultados) */
+.celda-resultado {
+    background-color: #fff; /* Fondo blanco */
+    color: #000; /* Texto negro */
+    font-weight: normal; /* Texto normal, como en la imagen */
+}

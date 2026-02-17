@@ -1,0 +1,17 @@
+{
+    "name": "Luis",
+    "surname": "Garcia",
+    "email": "luis.garcia@gmail.com",
+    "password": "qwerty123",
+    "job":{
+        "newspaper": "El Pais",
+        "department": "International"
+
+    },
+    "article":{
+        "title": "La economia mundial en 2024",
+        "content": "El crecimiento economico mundial se espera que sea del 3% en 2024, impulsado por la recuperacion de los mercados emergentes y las inversiones en tecnologia.",
+        "published_date": "2024-06-15"
+    },
+    "awards": ["world press photo", "Pulitzer"]
+}
