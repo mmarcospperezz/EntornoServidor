@@ -3,6 +3,7 @@
 use App\Http\Controllers\ClientController;
 use App\Http\Controllers\OrderController;
 use App\Http\Controllers\ProductController;
+use App\Http\Controllers\UserController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', [OrderController::class, 'index'])->name('index');
@@ -18,3 +19,20 @@ Route::delete('/order/{order}', [OrderController::class, 'destroy'])->name('orde
 // Product search (optional)
 Route::get('/product/search', [ProductController::class, 'search'])->name('product.search.form');
 Route::post('/product/search', [ProductController::class, 'searchPost'])->name('product.search');
+
+//AUTENTICACION
+//Rutas sin autenticación
+Route::middleware(['guest'])->group(function(){
+    //---
+});
+
+//Rutas con autenticación
+Route::middleware(['auth'])->group(function(){
+    //---
+    Route::get('logout', function(){
+        auth()->logout();
+        request()->session()->invalidate();
+        request()->session()->regenerateToken();
+        return redirect('/')-> with('success', 'Sesión cerrada correctamente.');
+    })->name('logout');
+});
